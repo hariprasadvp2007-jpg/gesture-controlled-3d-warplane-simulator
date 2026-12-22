@@ -80,7 +80,14 @@ The game also supports gesture-based weapon controls through webcam input.
 
 ## 📸 Screenshots
 
-Screenshots and gameplay demonstrations coming soon!
+### Game Title Screen
+![Game Title](screenshots/titlepage.png)
+
+### Gameplay
+![Gameplay](screenshots/gameplay.png)
+
+### Gesture Mappings
+![Code](screenshots/gesturecode.png)
 
 ## 📜 License
 
